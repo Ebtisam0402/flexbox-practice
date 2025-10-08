@@ -1,0 +1,85 @@
+/* 
+TODO: Add styles to match the layout in the image.
+Note: you should only need to use flexbox properties and margin/padding to create the layout.
+*/
+
+/*  HEADER  */
+header {
+  display: flex;                /* makes header a flex container */
+  justify-content: space-between; /* space between logo, nav, and user actions */
+  align-items: center;          /* vertically centers items */
+  padding: 1rem 2rem;
+  
+}
+
+nav {
+  display: flex;
+  gap: 1.5rem; /* space between links */
+}
+
+.user-actions {
+  display: flex;
+  
+}
+
+/*  HERO SECTION  */
+.hero {
+  text-align: center;
+  padding: 1rem 0.5rem;
+  
+}
+
+/*  CARD CONTAINER */
+.card-container {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap; /* makes it responsive */
+  padding: 1rem;
+}
+
+.card {
+ 
+  border-radius: 10px;
+  padding: 1rem;
+  text-align: center;
+  flex: 1 1 250px; /* flex-grow, flex-shrink, flex-basis */
+  
+}
+
+  /* FEATURES SECTION  */
+.features {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  padding: 1rem;
+ 
+}
+
+.feature-item {
+  flex: 1 1 250px;
+  
+  flex-wrap: wrap;
+  text-align: center;
+}
+
+/*  FOOTER  */
+.footer-content {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  padding: 1rem;
+  
+}
+
+.footer-section {
+  flex: 1 2 150px;
+  margin: 1rem;
+}
+
+.footer-bottom {
+  text-align: flex-end;
+  padding: 1rem;
+ 
+}
